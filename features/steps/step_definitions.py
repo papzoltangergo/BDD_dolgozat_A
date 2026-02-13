@@ -1,15 +1,15 @@
 from behave import given, when, then
 from src.number_range import is_in_range
 
-@given('number is "{number}"')
+@given('number is "{number:g}"')
 def number_range_given(context, number):
     context.number = number
 
-@given('minimum value is "{min_v}"')
+@given('minimum value is "{min_v:g}"')
 def min_number_range_given(context, min_v):
     context.min_v = min_v
 
-@given('maximum value is "{max_v}"')
+@given('maximum value is "{max_v:g}"')
 def max_number_range_given(context, max_v):
     context.max_v = max_v
 
